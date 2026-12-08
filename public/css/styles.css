@@ -104,10 +104,26 @@ a:hover {
 
 .brand {
   display: flex;
-  flex-direction: column;
-  gap: 0.05rem;
+  align-items: center;
+  gap: 0.65rem;
   color: var(--mist-soft);
   text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 2.6rem;
+  height: 3rem;
+  object-fit: contain;
+  background: #f7f3e8;
+  border: 1px solid rgba(201, 162, 74, 0.75);
+  border-radius: 5px;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
 }
 
 .brand:hover {
